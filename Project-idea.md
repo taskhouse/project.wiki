@@ -1,4 +1,4 @@
-# Features
+## Features
 
 - Projects
 	- Estimation, hours and price.
