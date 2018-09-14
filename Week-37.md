@@ -9,5 +9,6 @@
 - Idea brainstorming
 - Project synopsis
 - Cooperation agreement
+- Sprint planning
 
 **Resume:**
