@@ -1,1 +1,1 @@
-Welcome to the project wiki!
+In the wiki you will find our log of the project progession.
