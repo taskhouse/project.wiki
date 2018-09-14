@@ -9,6 +9,7 @@
 **Agenda:**
 - Select a name from the suggestions.
 - Cooperation agreement.
+- Supervisor agreement(?)
 - Sprint planning.
 
 **Resume:**
