@@ -12,6 +12,8 @@
 	- Skills (inspired from linkedin endorsements).
 	- References.
 	- Experience (How many years).
+	- Dashboard for monitoring ongoing projects.
+	- Scheduling of projects.
 - Employers
 	- Creates projects for workers.
 	- Search for candidates with in an area or by another criteria.
