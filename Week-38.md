@@ -1,4 +1,4 @@
-# Friday:
+# Monday:
 
 **Location:** SDU
 
