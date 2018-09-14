@@ -3,10 +3,11 @@
 **Location:** SDU
 
 **Preparation:**
-- None
+- Write name suggestions in [#1](https://github.com/somwork/project/issue/1).
 
 **Agenda:**
-- Cooperation agreement
-- Sprint planning
+- Select a name from the suggestions.
+- Cooperation agreement.
+- Sprint planning.
 
 **Resume:**
