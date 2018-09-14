@@ -1,5 +1,9 @@
 # Features
+
 - Projects
-	- 
-	- Estimation, hours and price
-	- Communication dialog about the project
+	- Estimation, hours and price.
+	- Communication dialog about the project (public).
+- Workers
+	- Makes an offer for a project, with their estimate and hourly rate.
+- Employers
+	- Creates projects for workers.
