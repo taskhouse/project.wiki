@@ -14,7 +14,7 @@
 	- Experience (How many years).
 	- Dashboard for monitoring ongoing projects.
 	- Scheduling of projects. (Calendar)
-	- Billing, we send moneys to workers
+	- Billing, we send money to workers
 - Employers
 	- Creates projects for workers.
 	- Search for candidates with in an area or by another criteria.
