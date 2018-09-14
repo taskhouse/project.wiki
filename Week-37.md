@@ -12,3 +12,6 @@
 - Sprint planning
 
 **Resume:**
+- Brainstormed ideas/features [see](https://github.com/somwork/project/wiki/Project-idea).
+- Uploaded project synopsis.
+- Cooperation agreement and sprint planning moved to next monday.
