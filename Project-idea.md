@@ -5,5 +5,8 @@
 	- Communication dialog about the project (public).
 - Workers
 	- Makes an offer for a project, with their estimate and hourly rate.
+	- Skills (inspired from linkedin endorsements)
+	- References
+	- Experience (How many years)
 - Employers
 	- Creates projects for workers.
