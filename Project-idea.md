@@ -1,15 +1,16 @@
 ## Features
 
 - Projects
-	- Estimation, hours and price. (Minimum rates based on geolocation)
+	- Estimation, hours and price (Minimum rates based on geolocation).
 	- Communication dialog about the project (public).
 	- Reserve the offer when a worker(s) are confirmed by the employer.
-    - Employer can reach out to a worker directly
+    - Employer can reach out to a worker directly.
+	- Chat for employer and worker(s).
 - Workers
 	- Makes an offer for a project, with their time estimate and hourly rate.
-	- Skills (inspired from linkedin endorsements)
-	- References
-	- Experience (How many years)
+	- Skills (inspired from linkedin endorsements).
+	- References.
+	- Experience (How many years).
 - Employers
 	- Creates projects for workers.
 	- Search for candidates with in an area or by another criteria.
