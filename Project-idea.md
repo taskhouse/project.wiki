@@ -4,7 +4,7 @@
 	- Estimation, hours and price.
 	- Communication dialog about the project (public).
 	- Reserve the offer when a worker(s) are confirmed by the employer.
-        - Employer can reach out to a worker directly
+    - Employer can reach out to a worker directly
 
 - Workers
 	- Makes an offer for a project, with their time estimate and hourly rate.
