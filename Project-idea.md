@@ -3,9 +3,11 @@
 - Projects
 	- Estimation, hours and price.
 	- Communication dialog about the project (public).
-	- Reserve the offer when a worker(s) are confirmed.
+	- Reserve the offer when a worker(s) are confirmed by the employer.
+        - Employer can reach out to a worker directly
+
 - Workers
-	- Makes an offer for a project, with their estimate and hourly rate.
+	- Makes an offer for a project, with their time estimate and hourly rate.
 	- Skills (inspired from linkedin endorsements)
 	- References
 	- Experience (How many years)
