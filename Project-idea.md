@@ -4,8 +4,8 @@
 	- Estimation, hours and price (Minimum rates based on geolocation).
 	- Communication dialog about the project (public).
 	- Reserve the offer when a worker(s) are confirmed by the employer.
-    - Employer can reach out to a worker directly.
-	- Chat for employer and worker(s).
+    - Employer can reach out to a worker directly. **(Nice to have)**
+	- Chat for employer and worker(s), to communicate about the ongoing project.
 	- Time tracking for the workers, gives the employer a realtime overview of the project progress.
 - Workers
 	- Makes an offer for a project, with their time estimate and hourly rate.
