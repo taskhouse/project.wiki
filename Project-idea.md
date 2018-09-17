@@ -19,5 +19,5 @@
 	- Creates projects for workers.
 	- Search for candidates with in an area or by another criteria. **(Nice to have)**
 	- Dashboard for ongoing projects.
-	- Billing, we receive money from the employer and holds them until the project is confirmed.
+	- Billing, we receive money from the employer and holds them until the project is confirmed. **(Nice to have)**
 
