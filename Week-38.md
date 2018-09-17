@@ -16,3 +16,15 @@
 **Resume:**
 - The selected name is: taskhouse.io 🎉 
 - The Cooperation agreement was accepted by everyone.
+
+# Friday
+
+**Location:** Frederik?
+
+**Preparation:**
+- None
+
+**Agenda:**
+- Finalize scrum definition
+
+**Resume:**
