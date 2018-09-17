@@ -25,5 +25,6 @@
 
 **Agenda:**
 - Finalize scrum definition
+- Projectfoundation
 
 **Resume:**
