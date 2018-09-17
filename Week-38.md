@@ -15,3 +15,4 @@
 
 **Resume:**
 - The selected name is: taskhouse.io 🎉 
+- The Cooperation agreement was accepted by everyone.
