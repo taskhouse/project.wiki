@@ -2,7 +2,7 @@
 
 - Projects
 	- Estimation, hours and price (Minimum rates based on geolocation).
-	- Communication dialog about the project (public).
+	- Communication dialog about the project, public for every worker.
 	- Reserve the offer when a worker(s) are confirmed by the employer.
     - Employer can reach out to a worker directly. **(Nice to have)**
 	- Chat for employer and worker(s), to communicate about the ongoing project.
