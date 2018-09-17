@@ -11,7 +11,6 @@
 - Cooperation agreement.
 - Define scrum usage and scope within this project.
 - Supervisor agreement
-- Sprint planning.
 
 **Resume:**
 - The selected name is: taskhouse.io 🎉 
