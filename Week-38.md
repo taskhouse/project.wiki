@@ -15,6 +15,9 @@
 **Resume:**
 - The selected name is: taskhouse.io 🎉 
 - The Cooperation agreement was accepted by everyone.
+- Supervisor agreement send to review.
+- Prioritized project idea features. 💡
+- Discussed the project foundation.
 
 # Friday
 
