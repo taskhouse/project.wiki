@@ -9,6 +9,7 @@
 **Agenda:**
 - Select a name from the suggestions.
 - Cooperation agreement.
+- Define scrum usage and scope within this project.
 - Supervisor agreement(?)
 - Sprint planning.
 
