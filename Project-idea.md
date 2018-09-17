@@ -9,15 +9,15 @@
 	- Time tracking for the workers, gives the employer a realtime overview of the project progress. **(Nice to have)**
 - Workers
 	- Makes an offer for a project, with their price estimate.
-	- Skills (inspired from linkedin endorsements).
-	- References.
-	- Experience (How many years).
 	- Dashboard for monitoring ongoing projects.
-	- Scheduling of projects. (Calendar).
-	- Billing, we send money to workers.
+	- Skills (inspired from linkedin endorsements). **(Nice to have)**
+	- References. **(Nice to have)**
+	- Experience (How many years). **(Nice to have)**
+	- Scheduling of projects. (Calendar). **(Nice to have)**
+	- Billing, we send money to workers. **(Nice to have)**
 - Employers
 	- Creates projects for workers.
-	- Search for candidates with in an area or by another criteria.
+	- Search for candidates with in an area or by another criteria. **(Nice to have)**
 	- Dashboard for ongoing projects.
 	- Billing, we receive money from the employer and holds them until the project is confirmed.
 
