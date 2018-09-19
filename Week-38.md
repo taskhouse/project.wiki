@@ -28,6 +28,6 @@
 
 **Agenda:**
 - Finalize scrum definition
-- Projectfoundation
+- Projectfoundation - deadline 28/9
 
 **Resume:**
