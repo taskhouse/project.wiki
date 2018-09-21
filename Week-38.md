@@ -28,7 +28,9 @@
 
 **Agenda:**
 - Finalize scrum definition
-- Projectfoundation - deadline 28/9
+- Project foundation - deadline 28/9
 
 **Resume:**
-- Decide on scrum buts. 
+- Formulated scrum buts.
+- Worked on project foundation.
+- Contacted supervisor to setup a new meeting.
