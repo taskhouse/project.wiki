@@ -13,3 +13,5 @@ CEO of the week: Alex
 - Create a more detailed gantt diagram with milestones.
 
 **Resume:**
+
+# Friday
