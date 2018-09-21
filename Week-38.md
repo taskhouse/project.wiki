@@ -31,3 +31,4 @@
 - Projectfoundation - deadline 28/9
 
 **Resume:**
+- Decide on scrum buts. 
