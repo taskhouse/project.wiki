@@ -8,7 +8,7 @@ CEO of the week: Alex
 - None
 
 **Agenda:**
-- Domain modelling
+- Domain modeling
 - Define deliverables
 - Create a more detailed gantt diagram with milestones.
 
