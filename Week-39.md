@@ -23,7 +23,7 @@ CEO of the week: Alex
 **Location:** SDU (10:00am)
 
 **Preparation:** 
--None
+- None
 
 
 **Agenda:**
