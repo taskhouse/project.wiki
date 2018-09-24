@@ -14,7 +14,7 @@ CEO of the week: Alex
 
 **Resume:**
 * Created [domain model](https://drive.google.com/open?id=1FxzeivBg8Za0kTbMXXS6Qsq9zPis1kl8)
-* deliverables has been defined in the "Project Foundation" document. 
+*  More deliverables has been added in the "Project Foundation" document. 
 * The _"preparation"_ sprint has been expanded with one week and will now end on the 5. of September. 
 * Jeppe wasn't participating.
 * Gantt diagram has been postponed, do to a lack of information.
