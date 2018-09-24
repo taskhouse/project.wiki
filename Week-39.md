@@ -14,4 +14,16 @@ CEO of the week: Alex
 
 **Resume:**
 
+
 # Friday
+
+**Location:**
+
+
+**Preparation:**
+
+
+**Agenda:**
+
+
+**Resume:**
