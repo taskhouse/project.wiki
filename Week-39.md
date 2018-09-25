@@ -18,6 +18,7 @@ CEO of the week: Alex
 * The _"preparation"_ sprint has been expanded with one week and will now end on the 5. of September. 
 * Jeppe wasn't participating.
 * Gantt diagram has been postponed, do to a lack of information.
+
 # Tuesday
 
 **Location:** SDU (10:00am)
@@ -28,5 +29,21 @@ CEO of the week: Alex
 
 **Agenda:**
 - meet with our guidance counselor
+
+**Resume:**
+- The project foundation has been review with the counselor.
+- The project foundation has been re-discussed and expanded.
+- Jeppe wasn't participating.
+- Mads wasn't participating.
+
+# Friday
+**Location:** ?
+
+**Preparation:** 
+- ?
+
+
+**Agenda:**
+- ?
 
 **Resume:**
