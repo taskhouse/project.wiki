@@ -37,13 +37,14 @@ CEO of the week: Alex
 - Mads wasn't participating.
 
 # Friday
-**Location:** ?
+**Location:** Discord
 
 **Preparation:** 
-- ?
+- none
 
 
 **Agenda:**
-- ?
+- updateing the project foundation
 
 **Resume:**
+- useing the feedback we were given from our counselor, we fixed some spelling errors and reworked some content.
