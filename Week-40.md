@@ -11,3 +11,5 @@ CEO of the week: Niclas
 - Sprint plan
 
 **Resume:**
+- Mail to supervisor regarding review.
+- Contacted group 7
