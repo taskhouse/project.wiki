@@ -44,6 +44,8 @@ CEO of the week: Niclas
 **Resume:**
 - Review with group 5.
 - Talked with our supervisor about the review.
+- Send Ano an email Wednesday the 10th.
+- Try to find out the design layout and design solutions.
 
 # REVIEW COMMENTS
 ### Points
@@ -98,10 +100,6 @@ CEO of the week: Niclas
 * none
 ## Methods is well described.
 ## Risks well described.
-
-### Send Ano an email Wednesday the 10th.
-
-### Try to find out the design layout and design solutions.
 
 
 
