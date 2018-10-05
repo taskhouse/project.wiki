@@ -45,8 +45,7 @@ CEO of the week: Niclas
 - Review with group 5.
 - Talked with our supervisor about the review.
 
-# REVIEW
-# Project foundation
+# REVIEW COMMENTS
 ### Points
 * Overall its good.
 * The method section is great and good informed.
