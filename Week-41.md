@@ -1,8 +1,8 @@
-CEO of the week: Frederik?
+CEO of the week: Frederik
 
 # Friday
 
-**Location:** Frederik's place
+**Location:** Frederik's place?
 
 **Preparation:**
 - None
