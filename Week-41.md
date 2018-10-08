@@ -5,7 +5,7 @@ CEO of the week: Frederik
 **Location:** Frederik's place?
 
 **Preparation:**
-- None
+- RESTful
 
 **Agenda:**
 - Begin work on sprint tasks
