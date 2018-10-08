@@ -1,4 +1,4 @@
-CEO of the week: Frederik
+CEO of the week: Frederik?
 
 # Friday
 
