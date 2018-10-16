@@ -9,7 +9,7 @@ CEO of the week: Jeppe
 
 **Agenda:**
 - Docker 
-- Projekt bootstrapping
+- Project bootstrapping
 
 **Resume:**
 - Class setup:
