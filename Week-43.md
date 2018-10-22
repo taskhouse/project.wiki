@@ -13,7 +13,7 @@
 
 # Thursday
 
-**Location:** Niclas?
+**Location:** Niclas or Alex?
 
 **Preparation:**
 
