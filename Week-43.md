@@ -10,6 +10,16 @@
 
 **Resume:**
 
+# Wednesday
+
+**Location:**
+Uni: 0900 
+
+**Preparation:**
+
+**Agenda**
+
+**Resume**
 
 # Thursday
 
