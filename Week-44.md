@@ -13,6 +13,7 @@ CEO of the week: VGT
 - Completed final pull requests of sprint
 - Daily Scrum
 - Sprint retrospective
+- Sprint planning
 
 
 # Sprint week 41 - 43 Retrospective
