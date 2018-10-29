@@ -20,13 +20,16 @@ Uni: 0900
 **Agenda**
 
 **Resume**
+Superviser meeting
+Coding
 
 # Thursday
 
-**Location:** Niclas or Alex?
+**Location:** SDU 0800
 
 **Preparation:**
 
 **Agenda**
 
 **Resume**
+Coding 
