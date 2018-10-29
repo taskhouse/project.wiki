@@ -30,7 +30,7 @@ CEO of the week: VGT
 
 **Preperation**
 - Work on assigned tasks
-- Read about React (Kvartborg's document)
+- Read about React ( https://reactjs.org/tutorial/tutorial.html?fbclid=IwAR2S-2giLROeyfl10m6QCwBNp2Kpw6025NaZZJuyQJqcFQ07hkekrHWJoHI )
 
 #Friday 
 **Location**
