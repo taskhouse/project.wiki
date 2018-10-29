@@ -5,7 +5,7 @@ CEO of the week: VGT
 
 **Agenda** 
 - Sprint retrospective 
-- Spring planning
+- Sprint planning
 - Supervisor agenda
 
 
