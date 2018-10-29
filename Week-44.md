@@ -53,15 +53,5 @@ CEO of the week: VGT
 - Get better at looking through pull requests 
 - We need a standard for documenting our code
 
-# Wedensday
-
-**Location:** SDU
-
-**Preparation:**
-- Read [Get Started with React](https://reactjs.org/tutorial/tutorial.html).
-
-**Agenda:**
-
-**Resume:**
 
 
