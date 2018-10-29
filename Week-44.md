@@ -14,10 +14,11 @@ CEO of the week: VGT
 - Daily Scrum
 - Sprint retrospective (at bottom of wiki)
 - Sprint planning
+- Assigned work
 
 
 # Wednesday
-**Agenda for supervisor meeting* 
+**Agenda for supervisor meeting**
 - Expectations for report
 - Status update
 
