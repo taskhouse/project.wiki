@@ -2,6 +2,7 @@ CEO of the week: VGT
 
 # Monday 
 **Location:** SDU 
+
 **Agenda** 
 - Sprint retrospective 
 - Spring planning
