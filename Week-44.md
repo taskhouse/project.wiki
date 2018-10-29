@@ -24,6 +24,7 @@ CEO of the week: VGT
 
 **Room for improvement**
 - Poor organization 
+- Maintain the Git Kanban board
 - Project management a horrid mess, holding back progress
 - Too much "magic" in the code
 - Scrum is maintained badly
