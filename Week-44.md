@@ -12,8 +12,15 @@ CEO of the week: VGT
 **Resume** 
 - Completed final pull requests of sprint
 - Daily Scrum
-- Sprint retrospective
+- Sprint retrospective (at bottom of wiki)
 - Sprint planning
+
+
+# Wednesday
+**Agenda for supervisor meeting* 
+- 
+
+**Agenda**
 
 
 # Sprint week 41 - 43 Retrospective
