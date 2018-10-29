@@ -18,6 +18,9 @@ CEO of the week: VGT
 
 
 # Wednesday
+**Location**
+- SDU
+
 **Agenda for supervisor meeting**
 - Expectations for report
 - Status update
@@ -28,6 +31,11 @@ CEO of the week: VGT
 **Preperation**
 - Work on assgined tasks
 - Read about React (Kvartborg's document)
+
+#Friday 
+**Location**
+- Unknown 
+
 
 
 # Sprint week 41 - 43 Retrospective
