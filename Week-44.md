@@ -29,7 +29,7 @@ CEO of the week: VGT
 - Work on delegated work
 
 **Preperation**
-- Work on assgined tasks
+- Work on assigned tasks
 - Read about React (Kvartborg's document)
 
 #Friday 
