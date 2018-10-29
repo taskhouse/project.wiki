@@ -21,6 +21,7 @@ CEO of the week: VGT
 - 
 
 **Agenda**
+- Expectations for report
 
 
 # Sprint week 41 - 43 Retrospective
