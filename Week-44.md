@@ -21,9 +21,7 @@ CEO of the week: VGT
 **Location**
 - SDU
 
-**Agenda for supervisor meeting**
-- Expectations for report
-- Status update
+**Supervisor meeting cancelled**
 
 **Agenda**
 - Work on delegated work
