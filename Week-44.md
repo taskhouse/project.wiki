@@ -18,10 +18,15 @@ CEO of the week: VGT
 
 # Wednesday
 **Agenda for supervisor meeting* 
-- 
+- Expectations for report
+- Status update
 
 **Agenda**
-- Expectations for report
+- Work on delegated work
+
+**Preperation**
+- Work on assgined tasks
+- Read about React (Kvartborg's document)
 
 
 # Sprint week 41 - 43 Retrospective
