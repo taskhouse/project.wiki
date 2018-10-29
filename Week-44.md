@@ -6,10 +6,11 @@ CEO of the week: VGT
 **Agenda** 
 - Sprint retrospective 
 - Spring planning
+- Supervisor agenda
 
 
 **Resume** 
-- Completed final ull requests of sprint
+- Completed final pull requests of sprint
 - Daily Scrum
 - Sprint retrospective
 
