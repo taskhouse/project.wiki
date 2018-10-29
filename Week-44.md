@@ -36,6 +36,7 @@ CEO of the week: VGT
 - We work best when we have a plan before meeting, so let's plan 
 - Delegate homework
 - Get better at looking through pull requests 
+- We need a standard for documenting our code
 
 
 
