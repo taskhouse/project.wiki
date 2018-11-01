@@ -19,7 +19,7 @@ CEO of the week: VGT
 
 # Wednesday
 **Location**
-- SDU
+- Working from home
 
 **Supervisor meeting cancelled**
 
@@ -30,10 +30,16 @@ CEO of the week: VGT
 - Work on assigned tasks
 - Read about React ( https://reactjs.org/tutorial/tutorial.html?fbclid=IwAR2S-2giLROeyfl10m6QCwBNp2Kpw6025NaZZJuyQJqcFQ07hkekrHWJoHI )
 
-#Friday 
+**Resume**
+- Worked on delegated tasks
+
+# Friday 
 **Location**
 - Unknown 
 
+**Preperation**
+- Work on delegated work 
+- Read about React ( https://reactjs.org/tutorial/tutorial.html?fbclid=IwAR2S-2giLROeyfl10m6QCwBNp2Kpw6025NaZZJuyQJqcFQ07hkekrHWJoHI )
 
 
 # Sprint week 41 - 43 Retrospective
