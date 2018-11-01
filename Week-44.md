@@ -12,7 +12,7 @@ CEO of the week: VGT
 **Resume** 
 - Completed final pull requests of sprint
 - Daily Scrum
-- Sprint retrospective (at bottom of wiki)
+- Sprint retrospective (at bottom of page)
 - Sprint planning
 - Assigned work
 
