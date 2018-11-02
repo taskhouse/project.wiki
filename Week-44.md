@@ -35,11 +35,15 @@ CEO of the week: VGT
 
 # Friday 
 **Location**
-- Unknown 
+- Kvartborg 
 
 **Preperation**
 - Work on delegated work 
 - Read about React ( https://reactjs.org/tutorial/tutorial.html?fbclid=IwAR2S-2giLROeyfl10m6QCwBNp2Kpw6025NaZZJuyQJqcFQ07hkekrHWJoHI )
+
+**Agenda**
+- Work on delegated work 
+- Begin work on client
 
 
 # Sprint week 41 - 43 Retrospective
