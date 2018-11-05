@@ -14,7 +14,7 @@
 **Location:** sdu kl 9:00
 
 
-**Preparation:**
+**Preparation:** None
 
 **Agenda**
 vejleder møde
