@@ -11,7 +11,8 @@
 
 # Wednesday
 
-**Location:** sdu kl 9:00
+**Location:**
+- sdu kl 9:00
 
 
 **Preparation:** None
@@ -25,7 +26,7 @@
 # Friday
 
 **Location:** 
-Hos Victor
+- Hos Victor kl. 9:00
 
 **Preparation:** none
 
