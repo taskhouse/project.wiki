@@ -17,16 +17,19 @@
 **Preparation:** None
 
 **Agenda**
-vejleder møde
+- Consular meeting
 
 **Resume**
+- Consular didn't come
 
-# Thursday
+# Friday
 
-**Location:**
+**Location:** 
+Hos Victor
 
-**Preparation:**
+**Preparation:** none
 
-**Agenda**
-
+**Agenda** 
+- intro to client
+ 
 **Resume**
