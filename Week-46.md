@@ -3,7 +3,7 @@
 **Location:** SDU
 
 **Preparation:**
-- Node
+- Look at PR's at home
 
 **Agenda:**
 - Create Video
@@ -11,7 +11,7 @@
 - Retrospective
 
 **Resume:**
--
+- None
 
 
 # Wednesday
@@ -27,7 +27,7 @@
 - Meeting with Anooshmita.
 
 **Resume**
-- 
+-  None
 
 # Friday
 
@@ -41,4 +41,4 @@
 - None
  
 **Resume**
--
+- None
