@@ -42,3 +42,21 @@
  
 **Resume**
 - None
+
+# Retrospective
+- Godt
+	- Vi kommer stille og roligt fremad.
+	- GIT fungerer godt. 🎉
+	- Review af PR har fungeret rigtig godt.
+	- Overblik er blevet bedre.
+	- Kommentarer i PR er blevet meget bedre.
+- Kan forbedres
+	- Vi skal igang med at skrive dokumentation (Rapport).
+	- Kan vi få mere overblik
+	- Kan vi få endnu flere til at review på hver PR.
+	- Hold kanban opdateret.
+	- Vi er ikke kommet i mål med sprint.
+	- For store PR husk at lav en ting adgangen, hellere flere en få store.
+	- Svært skelne mellem hvad der er React / JavaScript.
+	
+
