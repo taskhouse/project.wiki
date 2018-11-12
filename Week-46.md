@@ -58,5 +58,7 @@
 	- Vi er ikke kommet i mål med sprint.
 	- For store PR husk at lav en ting adgangen, hellere flere en få store.
 	- Svært skelne mellem hvad der er React / JavaScript.
+	- Stille krav i forhold til at få ting gjort færdig.
+	- Husk at kigge jeres commit ændringer før i pusher til pr, det gør reviewers job nemmere. 😄 
 	
 
