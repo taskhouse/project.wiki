@@ -34,6 +34,6 @@
 - intro to client
  
 **Resume**
--made taskmanagement views
--authentication progress
--signup view in progress
+- made taskmanagement views
+- authentication progress
+- signup view in progress
