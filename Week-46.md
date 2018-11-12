@@ -24,7 +24,8 @@
 
 
 **Preparation:**
-- None
+- Read up on what the contents of the report should be.
+- Work on the ongoing PR's.
 
 **Agenda**
 - Talk Report with Anooshmita.
