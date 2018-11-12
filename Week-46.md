@@ -11,7 +11,10 @@
 - Retrospective
 
 **Resume:**
-- None
+- Worked on PR's
+- Sprint retrospective
+- Sprint planning
+- Written mail to Annoshmita
 
 
 # Wednesday
@@ -25,7 +28,7 @@
 
 **Agenda**
 - Talk Report with Anooshmita.
-- 
+- Work on sprint tasks.
 
 **Resume**
 -  None
