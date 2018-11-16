@@ -37,16 +37,16 @@
 # Friday
 
 **Location:** 
-- None
+- Victor
 
 **Preparation:**
-- None
+- Work on assign tasks
 
 **Agenda** 
-- None
+- Work on assign tasks
  
 **Resume**
-- None
+- Worked on assigned tasks
 
 # Retrospective
 - Godt
