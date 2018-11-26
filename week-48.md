@@ -22,3 +22,31 @@
 - Architecture 2 sections:
 - 1:  design (use case, domain model)
 - 2: how we did the testing and so on
+
+# Wednesday
+
+**Location:**
+- MMI 10:00
+
+**Preparation:**
+
+**Agenda**
+
+**Resume**
+
+# Friday
+
+**Location:** 
+- MMI 11:00
+
+**Preparation:**
+
+
+**Agenda** 
+
+ 
+**Resume**
+
+
+# Retrospective
+
