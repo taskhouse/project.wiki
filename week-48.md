@@ -26,9 +26,10 @@
 # Wednesday
 
 **Location:**
-- MMI 10:00
+- MMI 10:00 
 
 **Preparation:**
+- none
 
 **Agenda**
 
