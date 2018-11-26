@@ -23,6 +23,17 @@
 - 1:  design (use case, domain model)
 - 2: how we did the testing and so on
 
+# Tuesday
+
+**Location:** 
+- SDU kl 8:15
+
+**Preparation:**
+- None
+
+**Agenda:**
+- working on stuff
+
 # Wednesday
 
 **Location:**
