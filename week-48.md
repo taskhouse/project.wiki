@@ -20,5 +20,5 @@
 - Moscow checklist to show progress 
 - new point: reflection in CCM
 - Architecture 2 sections:
-1:  design (use case, domain model)
-2: how we did the testing and so on
+- 1:  design (use case, domain model)
+- 2: how we did the testing and so on
