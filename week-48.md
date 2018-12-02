@@ -43,27 +43,27 @@
 - supervisor meeting
 
 **Agenda**
--show codeing progress
+-show codeing progress to suporvisor
 
 **Resume**
--showed our project so far
--coded
+- showed our project so far
+- coded
 - was informed about eksamen focus points
--report
--program
+- report 
+- program is more importent this time
 
 # Friday
 
 **Location:** 
-- vicktor kl 9
+- vicktor kl 9:00
 
 **Preparation:**
--none
+- none
 
 **Agenda** 
--codeing
+- codeing
  
 **Resume**
-
+- 
 # Retrospective
 
