@@ -40,25 +40,30 @@
 - MMI 10:00 
 
 **Preparation:**
-- none
+- supervisor meeting
 
 **Agenda**
+-show codeing progress
 
 **Resume**
+-showed our project so far
+-coded
+- was informed about eksamen focus points
+-report
+-program
 
 # Friday
 
 **Location:** 
-- MMI 11:00
+- vicktor kl 9
 
 **Preparation:**
-
+-none
 
 **Agenda** 
-
+-codeing
  
 **Resume**
-
 
 # Retrospective
 
