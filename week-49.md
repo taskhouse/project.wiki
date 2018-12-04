@@ -7,9 +7,10 @@
 - None
 
 **Agenda:**
--N/A
+- none
 
 **Resume:**
+-N/A
 
 
 # Tuesday
