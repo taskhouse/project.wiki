@@ -51,7 +51,7 @@ http://www.citethisforme.com/guides/harvard/how-to-cite-a-website
 # Friday
 
 **Location:** 
-
+unknown but we meet
 
 **Preparation:**
 
