@@ -51,13 +51,14 @@ http://www.citethisforme.com/guides/harvard/how-to-cite-a-website
 # Friday
 
 **Location:** 
-unknown but we meet
+- 08:00 at kvartborgs place
 
 **Preparation:**
-
+-none
 
 **Agenda** 
-
+-finish codeing
+- start deployment
  
 **Resume**
 
